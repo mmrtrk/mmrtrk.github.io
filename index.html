@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mmrtrk</title>
+<meta name="description" content="mmrtrk: kendi yaptığım küçük ve işe yarar web araçları. Ücretsiz barkod ve QR kod oluşturucu ve daha fazlası.">
+<link rel="canonical" href="https://mmrtrk.github.io/">
+<meta property="og:site_name" content="mmrtrk">
+<meta property="og:title" content="mmrtrk">
+<meta property="og:description" content="Kendi yaptığım küçük ve işe yarar web araçları.">
+<meta property="og:url" content="https://mmrtrk.github.io/">
+<meta property="og:image" content="https://mmrtrk.github.io/favicon-192x192.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#faf9f6">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"mmrtrk","url":"https://mmrtrk.github.io/"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#0a1430);--card:light-dark(#ffffff,#111d42);--ink:light-dark(#141824,#eef1fb);--mute:light-dark(#5d6273,#a3acc8);--line:light-dark(#e7e3da,#243159);--orange:#ED7D31;--navy:#0b1d4f;--sun:#ffc62b;--blue:#1f4fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{text-align:center;padding:64px 20px 40px}
+.hero picture img{width:min(220px,52vw);height:auto;display:block;margin:0 auto;transform:rotate(-3deg)}
+.hero h1{font-size:clamp(44px,9vw,72px);font-weight:700;letter-spacing:-.03em;line-height:1;margin-top:18px}
+.hero h1 span{color:var(--orange)}
+.hero p{margin:14px auto 0;color:var(--mute);max-width:40ch;font-size:17px}
+.rule{width:56px;height:4px;border-radius:4px;background:var(--sun);margin:22px auto 0}
+</style>
+<header class="hero">
+  <picture>
+    <source srcset="mc-amblem-koyu.webp" media="(prefers-color-scheme: dark)">
+    <img src="mc-amblem.webp" alt="mmrtrk amblemi" width="400" height="400">
+  </picture>
+  <h1>mmrtrk<span>.</span></h1>
+  <p>Kendi ellerimle yaptığım, işe yarar küçük araçlar.</p>
+  <div class="rule"></div>
+</header>
+
+<style>
+main{max-width:960px;margin:0 auto;padding:12px 20px 40px}
+main h2{font-size:14px;font-weight:600;color:var(--mute);text-align:center;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.card{display:grid;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;text-decoration:none;position:relative;overflow:hidden;transition:transform .18s,box-shadow .18s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 16px 40px -18px rgba(11,29,79,.45)}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--orange)}
+.thumb{height:92px;border-radius:12px;background:var(--navy);display:flex;align-items:center;justify-content:center;gap:3px;padding:0 24px}
+.thumb i{display:block;height:52px;background:#fff;border-radius:1px}
+.card h3{font-size:21px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.go{font-weight:600;color:var(--blue);font-size:15px}
+.card.soon{border-style:dashed;background:none}
+.card.soon::before{background:var(--line)}
+.card.soon .thumb{background:none;border:1px dashed var(--line);color:var(--mute);font-size:28px}
+</style>
+<main>
+  <h2>Projeler</h2>
+  <div class="grid">
+    <a class="card" href="/barkod/">
+      <div class="thumb" id="bars" aria-hidden="true"></div>
+      <h3>barkod oluşturucu</h3>
+      <p>Code 128, QR, EAN-13, ITF-14 ve Code 39. Kodunu yaz, barkodun anında hazır.</p>
+      <span class="go">Aç →</span>
+    </a>
+    <div class="card soon">
+      <div class="thumb" aria-hidden="true">+</div>
+      <h3>Sıradaki proje</h3>
+      <p>Yolda. Yakında burada.</p>
+    </div>
+  </div>
+</main>
+
+<style>
+footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 16px 36px}
+</style>
+<footer>© 2026 mmrtrk</footer>
+
+<script>
+{
+  const w = [3,1,2,1,4,1,1,3,2,1,1,2,3,1,2,4,1,1,2,1,3,1,2,1,1,3,2,1];
+  document.getElementById('bars').innerHTML = w.map(x => `<i style="width:${x}px"></i>`).join('');
+}
+</script>
+</body>
+</html>
